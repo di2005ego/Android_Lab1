@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выберите город:"
+            android:textSize="18sp" />
+
+        <RadioGroup
+            android:id="@+id/cityGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/moscow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Москва"/>
+
+            <RadioButton
+                android:id="@+id/nizhny"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Нижний Новгород"/>
+
+            <RadioButton
+                android:id="@+id/saransk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Саранск"/>
+
+            <RadioButton
+                android:id="@+id/spb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Санкт-Петербург"/>
+
+            <RadioButton
+                android:id="@+id/ekb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Екатеринбург"/>
+
+            <RadioButton
+                android:id="@+id/penza"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Пенза"/>
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выберите период:"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp" />
+
+        <RadioGroup
+            android:id="@+id/periodGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/now"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Сейчас"/>
+
+            <RadioButton
+                android:id="@+id/today"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Сегодня"/>
+
+            <RadioButton
+                android:id="@+id/tomorrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Завтра"/>
+
+            <RadioButton
+                android:id="@+id/threeDays"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3 дня"/>
+
+            <RadioButton
+                android:id="@+id/tenDays"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10 дней"/>
+
+            <RadioButton
+                android:id="@+id/twoWeeks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 недели"/>
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/openButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Открыть прогноз"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
